@@ -25,6 +25,63 @@ An AI-powered finance assistance agent that understands finance-related queries 
 - **Financial APIs** – External financial data
 - **Tool Calling** – Task-specific tool execution
 
+  Steps to Run Locally
+
+Prerequisites
+
+Make sure the following are installed on your Mac:
+
+Python 3
+
+Git
+
+Google ADK
+
+1. Clone the Repository
+
+Open Terminal and run:
+
+git clone https://github.com/YOUR_USERNAME/AI-Finance-Assistance-Agent.git
+cd AI-Finance-Assistance-Agent
+
+2. Create a Virtual Environment
+
+python3 -m venv venv
+
+Activate the virtual environment:
+
+source venv/bin/activate
+
+3. Install Dependencies
+
+pip install -r requirements.txt
+
+4. Configure Environment Variables
+
+Copy the example environment file:
+
+cp .env.example .env
+
+Open the .env file and add your actual API key:
+
+GROQ_API_KEY=your_groq_api_key_here
+
+Do not upload or commit the .env file to GitHub.
+
+5. Run the Agent
+
+Start the Google ADK web interface:
+
+adk web
+
+Open the local URL displayed in the terminal in your browser.
+
+6. Deactivate the Virtual Environment
+
+When you are finished, you can deactivate the virtual environment:
+
+deactivate
+
 ## Sample Query
 
 **User:**
