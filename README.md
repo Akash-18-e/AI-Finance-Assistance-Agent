@@ -29,50 +29,6 @@ Explain compound interest with an example.
 🧠 LLM-based query understanding and response generation
 🔄 Agent-based workflow for selecting appropriate tools
 
-🏗️ System Architecture
-                    ┌─────────────────────┐
-                    │       User          │
-                    │ Finance Query       │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │   Finance Agent     │
-                    │   Google ADK        │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │        LLM          │
-                    │ Query Understanding │
-                    │ & Decision Making   │
-                    └──────────┬──────────┘
-                               │
-                    ┌──────────┴──────────┐
-                    │                     │
-                    ▼                     ▼
-             ┌─────────────┐       ┌─────────────┐
-             │   Tools /   │       │ Web Search  │
-             │    APIs     │       │             │
-             └──────┬──────┘       └──────┬──────┘
-                    │                     │
-                    └──────────┬──────────┘
-                               ▼
-                    ┌─────────────────────┐
-                    │     Tool Results    │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │        LLM          │
-                    │ Response Generation │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │   Final Response    │
-                    └─────────────────────┘
-                    
 🛠️ Technologies Used
 Technology	Purpose
 Python	Core application development
